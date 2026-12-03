@@ -1,0 +1,8 @@
+{
+  "name": "PathForge AI",
+  "description": "PathForge AI — A personal AI Career Operating System that guides students step-by-step from Class 10 to their first job through personalized career discovery, adaptive skill roadmaps, AI project planning, and opportunity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
